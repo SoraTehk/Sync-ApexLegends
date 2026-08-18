@@ -1,0 +1,2 @@
+# Trailing NUL byte makes Git call it binary
+local/videoconfig.txt diff

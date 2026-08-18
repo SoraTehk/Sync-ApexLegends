@@ -1,0 +1,12 @@
+# Shader cache
+local/psoCache.pso
+
+# Game-streamed content
+assets/
+
+# Steam
+profile/steam_autocloud.vdf
+
+# Crash dumps / logs the engine drops here.
+*.dmp
+*.log
