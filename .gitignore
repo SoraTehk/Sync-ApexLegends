@@ -10,3 +10,6 @@ profile/steam_autocloud.vdf
 # Crash dumps / logs the engine drops here.
 *.dmp
 *.log
+
+# Backups taken by install.ps1
+backups/
